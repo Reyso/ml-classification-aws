@@ -1,0 +1,5 @@
+bucket_name = "substitua-por-um-nome-globalmente-unico"
+ami_id = "ami-SUBSTITUA-POR-UMA-AMI-AMAZON-LINUX-COMPATIVEL"
+region = "us-east-2"
+instance_type = "t3.micro"
+allowed_cidr = "203.0.113.10/32" # Substitua pelo seu IP publico
