@@ -37,7 +37,7 @@ flowchart LR
 
 Python, Scikit-learn, Joblib, Flask, Gunicorn, Terraform, Amazon EC2, Amazon S3 e AWS IAM.
 
-O Dockerfile do laboratório prepara um ambiente de ferramentas para Terraform e AWS CLI. A implantação em EC2 consultada executa Python/Gunicorn diretamente na instância.
+A implantação em EC2 executa Python/Gunicorn diretamente na instância.
 
 ## O que o código demonstra
 
